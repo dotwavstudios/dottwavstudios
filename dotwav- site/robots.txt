@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dotwavstudios.netlify.app/sitemap.xml
